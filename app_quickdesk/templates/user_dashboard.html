@@ -1,0 +1,37 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    </head>
+    <body>
+
+                      <header>  <h1>QuickDesk</h1>
+        <a href="/home/" class="return-home">HOME</a>  
+        <a href="/logoutuser/" class="log-out-box">LOG-OUT</a>  </header>
+       
+    <div class="sidebar-left">
+
+        <ul>
+            <li><a href="create_ticket">Create a ticket</a></li>
+            <li><a href="ticket_status">Ticket Status</a></li>
+            <li><a href="cancel_ticket">Cancel the ticket</a></li>
+            <li><a href="userprofile">Profile</a></li>
+        </ul>
+    </div>
+
+    <div class="sidebar-right">
+        {%block content%}
+        
+        {%endblock content%}
+    </div>
+        
+        <script src="" async defer></script>
+    </body>
+</html>
